@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Preamble of the Indian Constitution - detailed interactive explanation of every keyword for UPSC.">
+  <title>Preamble — Indian Polity</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .preamble-display{background:linear-gradient(135deg,#1a237e,#534bae);color:#fff;border-radius:var(--radius);padding:48px;text-align:center;margin:32px 0;position:relative;overflow:hidden;}
+    .preamble-display::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");}
+    .preamble-display h2{font-size:1.2rem;margin-bottom:24px;letter-spacing:2px;text-transform:uppercase;opacity:0.8;}
+    .preamble-text{font-size:1.15rem;line-height:2;position:relative;z-index:1;}
+    .preamble-text .keyword{background:rgba(255,111,0,0.3);padding:2px 8px;border-radius:4px;cursor:pointer;transition:all var(--transition);font-weight:700;}
+    .preamble-text .keyword:hover{background:rgba(255,111,0,0.6);}
+    .keyword-explanation{display:none;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:20px;margin:12px 0;text-align:left;color:var(--text);}
+    .keyword-explanation.active{display:block;animation:fadeIn 0.3s ease;}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(-8px);}to{opacity:1;transform:translateY(0);}}
+  </style>
+</head>
+<body>
+  <div id="loader"><div class="loader-spinner"></div></div>
+  <nav class="navbar"><div class="nav-content">
+    <a href="../index.html" class="nav-logo"><span>🏛️</span> Indian Polity</a>
+    <div class="nav-links" id="nav-links"><a href="../index.html">Home</a><a href="about-constitution.html">Constitution</a><a href="fundamental-rights.html">Rights</a><a href="parliament.html">Parliament</a><a href="judiciary.html">Judiciary</a><a href="quiz.html">Quiz</a><a href="notes.html">Notes</a><a href="contact.html">Contact</a></div>
+    <div class="nav-actions"><button class="search-btn">🔍</button><button class="theme-toggle">🌙</button><button class="hamburger"><span></span><span></span><span></span></button></div>
+  </div></nav>
+  <div class="search-modal"><div class="search-box"><input type="text" placeholder="Search topics... (Ctrl+K)"><div class="search-results"></div></div></div>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="../index.html">Home</a> <span>›</span> <span>Preamble</span></div>
+      <h1>🔖 The Preamble</h1>
+      <p>The soul of the Indian Constitution — click on keywords to explore their meaning.</p>
+    </div>
+  </header>
+
+  <section class="content-section">
+    <div class="container"><div class="content-body">
+
+      <div class="preamble-display" data-aos="zoom-in">
+        <h2>Preamble to the Constitution of India</h2>
+        <div class="preamble-text">
+          <strong>WE, THE PEOPLE OF INDIA</strong>, having solemnly resolved to constitute India into a
+          <span class="keyword" data-keyword="sovereign">SOVEREIGN</span>
+          <span class="keyword" data-keyword="socialist">SOCIALIST</span>
+          <span class="keyword" data-keyword="secular">SECULAR</span>
+          <span class="keyword" data-keyword="democratic">DEMOCRATIC</span>
+          <span class="keyword" data-keyword="republic">REPUBLIC</span>
+          and to secure to all its citizens:<br><br>
+          <span class="keyword" data-keyword="justice">JUSTICE</span>, social, economic and political;<br>
+          <span class="keyword" data-keyword="liberty">LIBERTY</span> of thought, expression, belief, faith and worship;<br>
+          <span class="keyword" data-keyword="equality">EQUALITY</span> of status and of opportunity;<br>
+          and to promote among them all<br>
+          <span class="keyword" data-keyword="fraternity">FRATERNITY</span> assuring the dignity of the individual and the 
+          <span class="keyword" data-keyword="unity">UNITY AND INTEGRITY</span> of the Nation;<br><br>
+          <strong>IN OUR CONSTITUENT ASSEMBLY</strong> this twenty-sixth day of November, 1949, do <strong>HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION</strong>.
+        </div>
+      </div>
+
+      <p style="text-align:center;color:var(--text-muted);font-size:0.9rem;">👆 Click on any highlighted keyword above to see its explanation below</p>
+
+      <div id="keyword-explanations">
+        <div class="keyword-explanation" id="exp-sovereign">
+          <h3>🏛️ Sovereign</h3>
+          <p>India is internally and externally <strong>sovereign</strong> — it is free from any external control. No foreign authority can dictate India's internal or external policies. India can acquire or cede territory. It joined the Commonwealth and the UN voluntarily.</p>
+        </div>
+        <div class="keyword-explanation" id="exp-socialist">
+          <h3>⚙️ Socialist</h3>
+          <p>Added by the <strong>42nd Amendment (1976)</strong>. India follows <strong>democratic socialism</strong> — a mixed economy where both public and private sectors coexist. The state aims to minimize inequality of income, status, and opportunity. Different from Marxist socialism.</p>
+        </div>
+        <div class="keyword-explanation" id="exp-secular">
+          <h3>🕊️ Secular</h3>
+          <p>Added by the <strong>42nd Amendment (1976)</strong>. India has no official state religion. All religions are treated equally by the state. Articles 25-28 guarantee freedom of religion. Indian secularism means <strong>equal respect for all religions</strong> (Sarva Dharma Sambhava).</p>
+        </div>
+        <div class="keyword-explanation" id="exp-democratic">
+          <h3>🗳️ Democratic</h3>
+          <p>India follows <strong>representative democracy</strong> — people elect their representatives through elections. The term encompasses political, social, and economic democracy. The Constitution ensures universal adult suffrage and periodic free elections.</p>
+        </div>
+        <div class="keyword-explanation" id="exp-republic">
+          <h3>👑 Republic</h3>
+          <p>The head of state (President) is <strong>elected, not hereditary</strong>. Unlike a monarchy (like UK where the King/Queen is the head), India's President is indirectly elected. This ensures no privileged class and political equality for all.</p>
+        </div>
+        <div class="keyword-explanation" id="exp-justice">
+          <h3>⚖️ Justice</h3>
+          <p>Three dimensions: <strong>Social Justice</strong> — equal treatment without discrimination; <strong>Economic Justice</strong> — no discrimination based on wealth; <strong>Political Justice</strong> — equal political rights to all. Social and economic justice drawn from DPSP, political justice from Fundamental Rights.</p>
+        </div>
+        <div class="keyword-explanation" id="exp-liberty">
+          <h3>🗽 Liberty</h3>
+          <p>Five types mentioned: liberty of <strong>thought, expression, belief, faith, and worship</strong>. Guaranteed through Fundamental Rights (Articles 19-22). Liberty doesn't mean absolute freedom — reasonable restrictions can be imposed in the interest of public order, morality, etc.</p>
+        </div>
+        <div class="keyword-explanation" id="exp-equality">
+          <h3>⚡ Equality</h3>
+          <p><strong>Equality of status</strong> — absence of special privileges for any section of society; <strong>Equality of opportunity</strong> — equal access to opportunities without discrimination. Enshrined in Articles 14-18 (Right to Equality). Includes abolition of untouchability and titles.</p>
+        </div>
+        <div class="keyword-explanation" id="exp-fraternity">
+          <h3>🤝 Fraternity</h3>
+          <p>A sense of <strong>brotherhood and sisterhood</strong> among all people of India. Essential for maintaining unity and integrity of the nation. The Preamble ensures fraternity by assuring the <strong>dignity of the individual</strong>.</p>
+        </div>
+        <div class="keyword-explanation" id="exp-unity">
+          <h3>🇮🇳 Unity and Integrity</h3>
+          <p>The word <strong>"Integrity"</strong> was added by the 42nd Amendment (1976). Unity refers to both psychological and territorial unity of the nation. This is crucial for a diverse country like India with multiple languages, religions, and cultures.</p>
+        </div>
+      </div>
+
+      <h2>Key Facts About the Preamble</h2>
+      <ul>
+        <li>The Preamble is based on the <strong>Objectives Resolution</strong> moved by Jawaharlal Nehru on 13 December 1946</li>
+        <li>It has been amended <strong>only once</strong> — by the 42nd Amendment Act, 1976 (added: Socialist, Secular, Integrity)</li>
+        <li><strong>Berubari Union case (1960)</strong>: SC said the Preamble is NOT a part of the Constitution</li>
+        <li><strong>Kesavananda Bharati case (1973)</strong>: SC overruled and held the Preamble IS a part of the Constitution</li>
+        <li>The Preamble is <strong>non-justiciable</strong> — it can't be enforced in a court of law</li>
+        <li>It can be <strong>amended</strong> under Article 368 (as done by 42nd Amendment)</li>
+      </ul>
+
+      <div class="info-box" data-aos="fade-up">
+        <h4>📌 UPSC Most Asked</h4>
+        <p>The Preamble indicates: (1) Source of authority — People of India, (2) Nature of State — Sovereign, Socialist, Secular, Democratic Republic, (3) Objectives — Justice, Liberty, Equality, Fraternity, (4) Date of adoption — 26 November 1949.</p>
+      </div>
+
+      <div style="margin-top:40px;display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="fundamental-rights.html" class="btn btn-primary">Next: Fundamental Rights →</a>
+        <a href="features.html" class="btn btn-secondary">← Previous</a>
+      </div>
+    </div></div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom"><p>© 2026 Indian Polity Learning Platform.</p></div></div></footer>
+  <button class="back-to-top">↑</button>
+  <script src="../js/main.js"></script>
+  <script>
+    // Interactive Preamble keywords
+    document.querySelectorAll('.keyword').forEach(kw => {
+      kw.addEventListener('click', () => {
+        const key = kw.getAttribute('data-keyword');
+        document.querySelectorAll('.keyword-explanation').forEach(el => el.classList.remove('active'));
+        const exp = document.getElementById('exp-' + key);
+        if (exp) { exp.classList.add('active'); exp.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+      });
+    });
+  </script>
+</body>
+</html>

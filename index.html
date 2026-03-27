@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn Indian Political Science & Polity for UPSC. Premium interactive educational platform for aspirants and beginners.">
+  <title>Indian Polity — Learn Political Science for UPSC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader"><div class="loader-spinner"></div></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-content">
+      <a href="index.html" class="nav-logo"><span>🏛️</span> Indian Polity</a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="pages/about-constitution.html">Constitution</a>
+        <a href="pages/fundamental-rights.html">Rights</a>
+        <a href="pages/parliament.html">Parliament</a>
+        <a href="pages/judiciary.html">Judiciary</a>
+        <a href="pages/quiz.html">Quiz</a>
+        <a href="pages/notes.html">Notes</a>
+        <a href="pages/contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="search-btn" aria-label="Search">🔍</button>
+        <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Search Modal -->
+  <div class="search-modal" id="search-modal">
+    <div class="search-box">
+      <input type="text" placeholder="Search topics... (Ctrl+K)" id="search-input">
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text" data-aos="fade-right">
+          <div class="hero-badge">📚 UPSC Polity Made Simple</div>
+          <h1>Master <span class="gradient-text">Indian Polity</span> with Clarity</h1>
+          <p>Your complete guide to understanding the Indian Constitution, governance, and political science — designed for UPSC aspirants and curious learners.</p>
+          <div class="hero-buttons">
+            <a href="pages/about-constitution.html" class="btn btn-primary">Start Learning →</a>
+            <a href="pages/quiz.html" class="btn btn-secondary">Take a Quiz</a>
+          </div>
+        </div>
+        <div class="hero-visual" data-aos="fade-left" data-aos-delay="200">
+          <div class="hero-illustration"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section" style="padding-top:40px;padding-bottom:40px;">
+    <div class="container">
+      <div class="stats-grid" data-aos="fade-up">
+        <div class="stat-card">
+          <div class="stat-number">395</div>
+          <div class="stat-label">Articles Covered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">12</div>
+          <div class="stat-label">Schedules Explained</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">105</div>
+          <div class="stat-label">Amendments Tracked</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Practice MCQs</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Topics -->
+  <section class="section" id="topics">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Explore Core Topics</h2>
+        <p style="color:var(--text-secondary);">Comprehensive coverage of all UPSC Polity syllabus areas</p>
+      </div>
+      <div class="topics-grid">
+        <a href="pages/about-constitution.html" class="topic-card" data-aos="fade-up">
+          <div class="card-icon" style="background:rgba(26,35,126,0.1);">📜</div>
+          <h3>Indian Constitution</h3>
+          <p>Origin, features, and significance of the world's longest written constitution.</p>
+        </a>
+        <a href="pages/historical-background.html" class="topic-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="card-icon" style="background:rgba(255,111,0,0.1);">⏳</div>
+          <h3>Historical Background</h3>
+          <p>From Regulating Act 1773 to Indian Independence Act 1947.</p>
+        </a>
+        <a href="pages/preamble.html" class="topic-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon" style="background:rgba(76,175,80,0.1);">🔖</div>
+          <h3>Preamble</h3>
+          <p>The soul of the Constitution — its philosophy, values, and keywords.</p>
+        </a>
+        <a href="pages/fundamental-rights.html" class="topic-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="card-icon" style="background:rgba(233,30,99,0.1);">⚖️</div>
+          <h3>Fundamental Rights</h3>
+          <p>Six fundamental rights guaranteed to every citizen of India.</p>
+        </a>
+        <a href="pages/dpsp.html" class="topic-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon" style="background:rgba(0,150,136,0.1);">📋</div>
+          <h3>DPSP</h3>
+          <p>Directive Principles — guidelines for governance and welfare state.</p>
+        </a>
+        <a href="pages/fundamental-duties.html" class="topic-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="card-icon" style="background:rgba(156,39,176,0.1);">🤝</div>
+          <h3>Fundamental Duties</h3>
+          <p>11 duties every Indian citizen is expected to follow.</p>
+        </a>
+        <a href="pages/parliament.html" class="topic-card" data-aos="fade-up">
+          <div class="card-icon" style="background:rgba(63,81,181,0.1);">🏛️</div>
+          <h3>Parliament</h3>
+          <p>Lok Sabha, Rajya Sabha, and the legislative process.</p>
+        </a>
+        <a href="pages/president.html" class="topic-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="card-icon" style="background:rgba(244,143,177,0.1);">👤</div>
+          <h3>President & VP</h3>
+          <p>Election, powers, and constitutional position.</p>
+        </a>
+        <a href="pages/prime-minister.html" class="topic-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon" style="background:rgba(255,193,7,0.1);">🎖️</div>
+          <h3>Prime Minister & CoM</h3>
+          <p>The real executive — PM, Cabinet, and Council of Ministers.</p>
+        </a>
+        <a href="pages/judiciary.html" class="topic-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="card-icon" style="background:rgba(121,85,72,0.1);">⚔️</div>
+          <h3>Judiciary</h3>
+          <p>Supreme Court, High Courts, and the judicial system.</p>
+        </a>
+        <a href="pages/emergency.html" class="topic-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon" style="background:rgba(244,67,54,0.1);">🚨</div>
+          <h3>Emergency Provisions</h3>
+          <p>National, State, and Financial emergency under the Constitution.</p>
+        </a>
+        <a href="pages/amendments.html" class="topic-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="card-icon" style="background:rgba(96,125,139,0.1);">✏️</div>
+          <h3>Amendments</h3>
+          <p>Key amendments that shaped modern India.</p>
+        </a>
+        <a href="pages/local-government.html" class="topic-card" data-aos="fade-up">
+          <div class="card-icon" style="background:rgba(139,195,74,0.1);">🏘️</div>
+          <h3>Local Government</h3>
+          <p>Panchayati Raj and Municipal bodies at grassroot level.</p>
+        </a>
+        <a href="pages/constitutional-bodies.html" class="topic-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="card-icon" style="background:rgba(0,188,212,0.1);">🏢</div>
+          <h3>Constitutional Bodies</h3>
+          <p>Election Commission, UPSC, CAG, and more.</p>
+        </a>
+        <a href="pages/election-process.html" class="topic-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon" style="background:rgba(103,58,183,0.1);">🗳️</div>
+          <h3>Election Process</h3>
+          <p>How elections are conducted in India.</p>
+        </a>
+        <a href="pages/political-parties.html" class="topic-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="card-icon" style="background:rgba(255,152,0,0.1);">🏳️</div>
+          <h3>Political Parties</h3>
+          <p>National parties, state parties, and the party system.</p>
+        </a>
+        <a href="pages/important-articles.html" class="topic-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon" style="background:rgba(33,150,243,0.1);">📌</div>
+          <h3>Important Articles</h3>
+          <p>Most frequently asked articles for UPSC exams.</p>
+        </a>
+        <a href="pages/schedules.html" class="topic-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="card-icon" style="background:rgba(205,220,57,0.1);">📑</div>
+          <h3>Schedules</h3>
+          <p>All 12 schedules of the Indian Constitution explained.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Did You Know -->
+  <section class="section" style="background:var(--gradient-subtle);">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Did You Know? 💡</h2>
+      </div>
+      <div class="topics-grid" style="grid-template-columns:repeat(auto-fill,minmax(340px,1fr));">
+        <div class="dyk-box" data-aos="fade-up">
+          <div class="dyk-icon">🇮🇳</div>
+          <div><strong>Longest Constitution:</strong> The Indian Constitution is the longest written constitution in the world with 395 articles (now 470+), 12 schedules & 105 amendments.</div>
+        </div>
+        <div class="dyk-box" data-aos="fade-up" data-aos-delay="100">
+          <div class="dyk-icon">✍️</div>
+          <div><strong>Handwritten:</strong> The original Constitution was handwritten by Prem Behari Narain Raizada in a flowing italic style. It was not printed or typed!</div>
+        </div>
+        <div class="dyk-box" data-aos="fade-up" data-aos-delay="200">
+          <div class="dyk-icon">📅</div>
+          <div><strong>2 Years 11 Months 18 Days:</strong> That's exactly how long the Constituent Assembly took to draft the Indian Constitution (Dec 1946 – Nov 1949).</div>
+        </div>
+        <div class="dyk-box" data-aos="fade-up" data-aos-delay="300">
+          <div class="dyk-icon">🗳️</div>
+          <div><strong>Universal Suffrage:</strong> India adopted universal adult suffrage from the very first election in 1951 — even the USA took until 1965 to fully implement it!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>More Resources</h2>
+      </div>
+      <div class="topics-grid" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr));">
+        <a href="pages/union-government.html" class="topic-card" data-aos="fade-up">
+          <div class="card-icon" style="background:rgba(26,35,126,0.1);">🏢</div>
+          <h3>Union Government</h3>
+          <p>Structure and powers of the Central Government.</p>
+        </a>
+        <a href="pages/state-government.html" class="topic-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="card-icon" style="background:rgba(255,111,0,0.1);">🏫</div>
+          <h3>State Government</h3>
+          <p>Governor, CM, State Legislature and more.</p>
+        </a>
+        <a href="pages/federal-system.html" class="topic-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon" style="background:rgba(76,175,80,0.1);">🔗</div>
+          <h3>Federal System</h3>
+          <p>Centre-State relations and distribution of power.</p>
+        </a>
+        <a href="pages/non-constitutional-bodies.html" class="topic-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="card-icon" style="background:rgba(156,39,176,0.1);">📊</div>
+          <h3>Non-Constitutional Bodies</h3>
+          <p>NITI Aayog, NHRC, CBI, and others.</p>
+        </a>
+        <a href="pages/governance.html" class="topic-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon" style="background:rgba(63,81,181,0.1);">📈</div>
+          <h3>Governance & Policies</h3>
+          <p>E-governance, transparency, and accountability.</p>
+        </a>
+        <a href="pages/pyq.html" class="topic-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="card-icon" style="background:rgba(244,67,54,0.1);">📝</div>
+          <h3>Previous Year Questions</h3>
+          <p>UPSC Prelims polity questions for practice.</p>
+        </a>
+        <a href="pages/making-of-constitution.html" class="topic-card" data-aos="fade-up">
+          <div class="card-icon" style="background:rgba(0,150,136,0.1);">🛠️</div>
+          <h3>Making of Constitution</h3>
+          <p>The Constituent Assembly and drafting process.</p>
+        </a>
+        <a href="pages/features.html" class="topic-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="card-icon" style="background:rgba(233,30,99,0.1);">⭐</div>
+          <h3>Features of Constitution</h3>
+          <p>What makes the Indian Constitution unique.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">🏛️ Indian Polity</div>
+          <p>A comprehensive learning platform for Indian Political Science, designed to help UPSC aspirants and beginners understand the Indian Constitution and governance system.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <ul>
+            <li><a href="pages/about-constitution.html">Constitution</a></li>
+            <li><a href="pages/fundamental-rights.html">Rights</a></li>
+            <li><a href="pages/parliament.html">Parliament</a></li>
+            <li><a href="pages/judiciary.html">Judiciary</a></li>
+            <li><a href="pages/amendments.html">Amendments</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Practice</h4>
+          <ul>
+            <li><a href="pages/quiz.html">Quizzes</a></li>
+            <li><a href="pages/pyq.html">PYQs</a></li>
+            <li><a href="pages/notes.html">Notes</a></li>
+            <li><a href="pages/important-articles.html">Articles</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>More</h4>
+          <ul>
+            <li><a href="pages/contact.html">Contact</a></li>
+            <li><a href="#topics">All Topics</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Indian Polity Learning Platform. Built for educational purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

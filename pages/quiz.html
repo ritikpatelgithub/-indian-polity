@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Indian Polity Quiz for UPSC - Test your knowledge with 20 MCQ questions.">
+  <title>Quiz — Indian Polity</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .quiz-start-screen{text-align:center;padding:60px 20px;}
+    .quiz-start-screen h2{font-size:2rem;margin-bottom:12px;}
+    .quiz-meta{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:36px;}
+    .quiz-meta-item{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 24px;font-size:0.9rem;}
+    .quiz-meta-item strong{display:block;font-size:1.2rem;color:var(--primary-light);}
+    .quiz-progress{margin-bottom:24px;}
+    .progress-bar{height:6px;background:var(--border);border-radius:10px;overflow:hidden;margin-top:8px;}
+    .progress-fill{height:100%;background:var(--gradient);border-radius:10px;transition:width 0.4s ease;}
+    .question-area{display:none;}
+    .question-area.active{display:block;}
+    .quiz-result{text-align:center;padding:40px 20px;display:none;}
+    .result-score{font-size:4rem;font-weight:800;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+    .result-label{font-size:1.2rem;color:var(--text-secondary);margin-bottom:24px;}
+    .quiz-nav{display:flex;justify-content:space-between;align-items:center;margin-top:28px;flex-wrap:wrap;gap:12px;}
+  </style>
+</head>
+<body>
+  <div id="loader"><div class="loader-spinner"></div></div>
+  <nav class="navbar"><div class="nav-content">
+    <a href="../index.html" class="nav-logo"><span>🏛️</span> Indian Polity</a>
+    <div class="nav-links" id="nav-links"><a href="../index.html">Home</a><a href="about-constitution.html">Constitution</a><a href="fundamental-rights.html">Rights</a><a href="parliament.html">Parliament</a><a href="judiciary.html">Judiciary</a><a href="quiz.html" class="active">Quiz</a><a href="notes.html">Notes</a><a href="contact.html">Contact</a></div>
+    <div class="nav-actions"><button class="search-btn">🔍</button><button class="theme-toggle">🌙</button><button class="hamburger"><span></span><span></span><span></span></button></div>
+  </div></nav>
+  <div class="search-modal"><div class="search-box"><input type="text" placeholder="Search topics... (Ctrl+K)"><div class="search-results"></div></div></div>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="../index.html">Home</a> <span>›</span> <span>Quiz</span></div>
+      <h1>🎯 Knowledge Quiz</h1>
+      <p>Test your Indian Polity knowledge — 20 questions, timed, with instant explanations.</p>
+    </div>
+  </header>
+
+  <section class="content-section">
+    <div class="container">
+      <div class="quiz-container" id="quiz-wrapper">
+
+        <!-- Start Screen -->
+        <div class="quiz-start-screen" id="start-screen">
+          <div style="font-size:4rem;margin-bottom:20px;">🏛️</div>
+          <h2>Indian Polity Quiz</h2>
+          <p style="color:var(--text-secondary);max-width:480px;margin:0 auto 24px;">Test your knowledge on the Indian Constitution, government structure, rights, judiciary, and more.</p>
+          <div class="quiz-meta">
+            <div class="quiz-meta-item"><strong>20</strong>Questions</div>
+            <div class="quiz-meta-item"><strong>20 min</strong>Duration</div>
+            <div class="quiz-meta-item"><strong>+1</strong>Each correct</div>
+            <div class="quiz-meta-item"><strong>No</strong>Negative marks</div>
+          </div>
+          <button id="start-btn" class="btn btn-primary" style="font-size:1.1rem;padding:16px 48px;">🚀 Start Quiz</button>
+        </div>
+
+        <!-- Quiz Area -->
+        <div id="quiz-area" style="display:none;">
+          <div class="quiz-progress">
+            <div style="display:flex;justify-content:space-between;font-size:0.85rem;color:var(--text-muted);">
+              <span>Question <span id="q-current">1</span> of <span id="q-total">20</span></span>
+              <span>⏱ <span id="timer">20:00</span></span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" id="progress-fill" style="width:5%;"></div></div>
+          </div>
+          <div id="question-display"></div>
+        </div>
+
+        <!-- Result Screen -->
+        <div class="quiz-result" id="result-screen">
+          <div style="font-size:4rem;margin-bottom:16px;">🏆</div>
+          <div class="result-score" id="result-score"></div>
+          <div class="result-label" id="result-label"></div>
+          <div id="result-breakdown" style="text-align:left;margin:20px 0;"></div>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+            <button onclick="restartQuiz()" class="btn btn-primary">🔄 Restart Quiz</button>
+            <a href="pyq.html" class="btn btn-secondary">📝 Try PYQs</a>
+          </div>
+        </div>
+
+      </div><!-- end quiz-container -->
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom"><p>© 2026 Indian Polity Learning Platform.</p></div></div></footer>
+  <button class="back-to-top">↑</button>
+  <script src="../js/main.js"></script>
+  <script>
+  const questions = [
+    {q:"The word 'Secular' was added to the Preamble by which Constitutional Amendment?",opts:["38th","42nd","44th","52nd"],ans:1,exp:"The 42nd Amendment Act, 1976 added the words 'Socialist', 'Secular' and 'Integrity' to the Preamble of the Constitution."},
+    {q:"Which Article deals with the 'Right to Constitutional Remedies'?",opts:["Art 19","Art 21","Art 32","Art 44"],ans:2,exp:"Article 32 — Right to Constitutional Remedies. Dr. Ambedkar called it the 'Heart and Soul' of the Constitution. It allows citizens to move the SC directly for enforcement of Fundamental Rights."},
+    {q:"The maximum strength of the Rajya Sabha as per the Constitution is:",opts:["225","238","250","252"],ans:2,exp:"Maximum strength of Rajya Sabha is 250 — 238 elected (12 per state proportionate to population) + 12 nominated by the President for their expertise in art, literature, science, and social service."},
+    {q:"Which Schedule of the Constitution contains the anti-defection law?",opts:["8th Schedule","9th Schedule","10th Schedule","11th Schedule"],ans:2,exp:"The 10th Schedule was added by the 52nd Amendment Act, 1985. It contains the anti-defection provisions — a member can be disqualified if they voluntarily give up party membership or vote against party directions."},
+    {q:"The President of India can dissolve:", opts:["Rajya Sabha","Lok Sabha","Both Houses","Neither House"],ans:1,exp:"Only the Lok Sabha can be dissolved by the President (on the advice of the PM under Article 85). The Rajya Sabha is a permanent body — it cannot be dissolved."},
+    {q:"Which body is described as the 'watchdog of public finance' in India?",opts:["Finance Commission","Planning Commission","Comptroller & Auditor General","Reserve Bank of India"],ans:2,exp:"The Comptroller & Auditor General (CAG) under Article 148 is the guardian/watchdog of public finance. Dr. Ambedkar considered CAG the most important constitutional officer. The CAG audits all expenditure of Union and State governments."},
+    {q:"The 'Kesavananda Bharati Case' (1973) established which doctrine?",opts:["Doctrine of Eclipse","Doctrine of Severability","Basic Structure Doctrine","Doctrine of Waiver"],ans:2,exp:"The Kesavananda Bharati vs State of Kerala (1973) case established the Basic Structure Doctrine — Parliament can amend any part of the Constitution but cannot destroy its basic structure (federalism, democracy, rule of law, separation of powers, etc.)."},
+    {q:"Habeas Corpus literally means:",opts:["We Command","To certify","You may have the body","To prohibit"],ans:2,exp:"'Habeas Corpus' (Latin for 'You may have the body') is a writ issued to produce a detained person before the court to examine the legality of detention. If detention is found illegal, the person is set free."},
+    {q:"Which Amendment reduced the voting age from 21 to 18 years?",opts:["42nd Amendment","44th Amendment","61st Amendment","73rd Amendment"],ans:2,exp:"The 61st Constitutional Amendment Act, 1989 reduced the minimum voting age from 21 years to 18 years for elections to the Lok Sabha and State Legislative Assemblies."},
+    {q:"The concept of 'Judicial Review' in India is borrowed from:",opts:["UK","Ireland","Canada","USA"],ans:3,exp:"India borrowed the concept of Judicial Review from the Constitution of the United States of America. However, India's judicial review is not as broad as in the US — it is subject to the words 'due process of law' vs India's 'procedure established by law'."},
+    {q:"Who appoints the Chief Election Commissioner of India?",opts:["Prime Minister","Chief Justice of India","Speaker of Lok Sabha","President of India"],ans:3,exp:"The Chief Election Commissioner (CEC) is appointed by the President of India (Article 324). The CEC can only be removed by impeachment — by an address of both Houses of Parliament with special majority, on grounds of proved misbehaviour or incapacity."},
+    {q:"India has a federal system with a strong central government — which country's model does this closest resemble?",opts:["USA","Australia","Canada","UK"],ans:2,exp:"India's federal model is closest to Canada — both have a strong Centre, residuary powers with the Centre (not states), and can become more unitary during emergencies. USA has a more balanced federation."},
+    {q:"Which writ is issued to quash the order of an inferior court/tribunal?",opts:["Mandamus","Certiorari","Prohibition","Quo Warranto"],ans:1,exp:"Certiorari is issued by a superior court to an inferior court to quash an order already passed if made without jurisdiction, in excess of jurisdiction, or in violation of principles of natural justice. 'Prohibition' prevents the inferior court from proceeding."},
+    {q:"The 'Zero Hour' in the Indian Parliament starts at:",opts:["10:00 AM","11:00 AM","12:00 Noon","2:00 PM"],ans:2,exp:"Zero Hour starts at 12:00 Noon — hence the name! It is an Indian parliamentary innovation (not mentioned in Rules of Procedure). Members can raise any urgent public importance matter without prior notice during this period."},
+    {q:"Under which Article can the President proclaim National Emergency?",opts:["Article 350","Article 352","Article 356","Article 360"],ans:1,exp:"Article 352 provides for the proclamation of National Emergency. Originally, the ground was 'internal disturbance' but the 44th Amendment (1978) changed it to 'armed rebellion'. National Emergency has been declared 3 times: 1962, 1971, and 1975."},
+    {q:"Which of the following is NOT a Fundamental Right under the Indian Constitution?",opts:["Right to Equality","Right to Property","Right to Freedom of Religion","Right to Constitutional Remedies"],ans:1,exp:"The Right to Property was originally a Fundamental Right (Article 31) but was removed by the 44th Amendment Act, 1978. It is now a legal/constitutional right under Article 300A — violation requires compensation but cannot be enforced through Article 32."},
+    {q:"How many fundamental duties are there in the Indian Constitution?",opts:["9","10","11","12"],ans:2,exp:"There are 11 Fundamental Duties — 10 were added by the 42nd Amendment (1976) on the recommendation of the Swaran Singh Committee, and the 11th was added by the 86th Amendment (2002) requiring parents to provide education to children aged 6-14."},
+    {q:"Which of the following is NOT mentioned in the Preamble to the Constitution of India?",opts:["Fraternity","Liberty","Federal","Justice"],ans:2,exp:"The word 'Federal' does not appear in the Preamble. The Preamble mentions: Sovereign, Socialist, Secular, Democratic, Republic, Justice (social, economic, political), Liberty, Equality, Fraternity, and Unity and Integrity of the Nation."},
+    {q:"The 73rd Amendment constitutionalized which system?",opts:["Cooperative societies","Panchayati Raj","Municipalities","Judicial Review"],ans:1,exp:"The 73rd Constitutional Amendment Act, 1992 added Part IX (Articles 243 to 243-O) which constitutionalized the Panchayati Raj system. It also added the 11th Schedule (29 subjects for Panchayats). The 74th Amendment dealt with urban local bodies (Municipalities)."},
+    {q:"Which part of the Indian Constitution deals with the Directive Principles of State Policy?",opts:["Part III","Part IV","Part IV-A","Part V"],ans:1,exp:"Part IV (Articles 36-51) contains the Directive Principles of State Policy. Part III contains Fundamental Rights. Part IV-A (added by 42nd Amendment) contains Fundamental Duties. Part V deals with the Union government structure."},
+  ];
+
+  let currentQ = 0, score = 0, answered = [], timer, timeLeft = 1200;
+
+  function startQuiz() {
+    document.getElementById('start-screen').style.display = 'none';
+    document.getElementById('quiz-area').style.display = 'block';
+    document.getElementById('q-total').textContent = questions.length;
+    renderQuestion();
+    startTimer();
+  }
+
+  function startTimer() {
+    timer = setInterval(() => {
+      timeLeft--;
+      const m = Math.floor(timeLeft/60).toString().padStart(2,'0');
+      const s = (timeLeft%60).toString().padStart(2,'0');
+      document.getElementById('timer').textContent = `${m}:${s}`;
+      if (timeLeft <= 0) { clearInterval(timer); showResult(); }
+    }, 1000);
+  }
+
+  function renderQuestion() {
+    const q = questions[currentQ];
+    document.getElementById('q-current').textContent = currentQ + 1;
+    document.getElementById('progress-fill').style.width = `${((currentQ+1)/questions.length)*100}%`;
+    const isAnswered = answered[currentQ] !== undefined;
+    const selectedIdx = answered[currentQ];
+
+    document.getElementById('question-display').innerHTML = `
+      <div class="quiz-question">
+        <h3><span class="q-num">${currentQ+1}</span>${q.q}</h3>
+        <div class="quiz-options">
+          ${q.opts.map((o,i)=>{
+            let cls = 'quiz-option';
+            if(isAnswered){
+              if(i===q.ans) cls+=' correct';
+              else if(i===selectedIdx && i!==q.ans) cls+=' incorrect';
+            }
+            return `<div class="${cls}" data-idx="${i}" onclick="${isAnswered?'':'selectAnswer('+i+')'}">
+              <span style="font-weight:700;margin-right:8px;">${String.fromCharCode(65+i)})</span>${o}
+            </div>`;
+          }).join('')}
+        </div>
+        ${isAnswered?`<div class="quiz-explanation">💡 ${q.exp}</div>`:''}
+      </div>
+      <div class="quiz-nav">
+        <button onclick="prevQ()" class="btn btn-secondary" ${currentQ===0?'disabled':''}>← Previous</button>
+        <span style="font-size:0.85rem;color:var(--text-muted);">${Object.keys(answered).length}/${questions.length} answered</span>
+        ${currentQ<questions.length-1?
+          `<button onclick="nextQ()" class="btn btn-primary">Next →</button>`:
+          `<button onclick="showResult()" class="btn btn-primary" style="background:var(--accent-green);border-color:var(--accent-green);">✅ Finish Quiz</button>`
+        }
+      </div>`;
+  }
+
+  function selectAnswer(idx) {
+    if (answered[currentQ] !== undefined) return;
+    answered[currentQ] = idx;
+    if (idx === questions[currentQ].ans) score++;
+    renderQuestion();
+  }
+
+  function nextQ() { if(currentQ < questions.length-1){ currentQ++; renderQuestion(); } }
+  function prevQ() { if(currentQ > 0){ currentQ--; renderQuestion(); } }
+
+  function showResult() {
+    clearInterval(timer);
+    document.getElementById('quiz-area').style.display = 'none';
+    const rs = document.getElementById('result-screen');
+    rs.style.display = 'block';
+    document.getElementById('result-score').textContent = `${score}/${questions.length}`;
+    const pct = (score/questions.length)*100;
+    let label = pct >= 80 ? '🏆 Excellent! UPSC Ready!' : pct >= 60 ? '👍 Good Performance! Keep Practicing.' : pct >= 40 ? '📚 Average — Review the weak topics.' : '💪 Keep Studying — You\'ll Improve!';
+    document.getElementById('result-label').textContent = label;
+    document.getElementById('result-breakdown').innerHTML = `
+      <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;">
+        <div style="background:var(--bg-card);border:1px solid var(--border);padding:16px 24px;border-radius:var(--radius-sm);text-align:center;"><div style="font-size:1.8rem;color:var(--accent-green);font-weight:700;">${score}</div><div style="font-size:0.8rem;color:var(--text-muted);">Correct</div></div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);padding:16px 24px;border-radius:var(--radius-sm);text-align:center;"><div style="font-size:1.8rem;color:var(--accent-red);font-weight:700;">${questions.length-score}</div><div style="font-size:0.8rem;color:var(--text-muted);">Incorrect</div></div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);padding:16px 24px;border-radius:var(--radius-sm);text-align:center;"><div style="font-size:1.8rem;color:var(--primary-light);font-weight:700;">${Math.round(pct)}%</div><div style="font-size:0.8rem;color:var(--text-muted);">Score %</div></div>
+      </div>`;
+  }
+
+  function restartQuiz() {
+    currentQ = 0; score = 0; answered = []; timeLeft = 1200;
+    document.getElementById('result-screen').style.display = 'none';
+    document.getElementById('quiz-area').style.display = 'block';
+    renderQuestion();
+    startTimer();
+  }
+
+  document.getElementById('start-btn').addEventListener('click', startQuiz);
+  </script>
+</body>
+</html>

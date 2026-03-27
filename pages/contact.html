@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact us for Indian Polity learning platform - suggestions, feedback, and queries.">
+  <title>Contact — Indian Polity</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start;margin-top:40px;}
+    @media(max-width:768px){.contact-grid{grid-template-columns:1fr;}}
+    .contact-info-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:32px;}
+    .contact-item{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--border);}
+    .contact-item:last-child{border-bottom:none;}
+    .contact-icon{font-size:1.5rem;min-width:40px;text-align:center;}
+    .contact-form{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:32px;}
+    .form-group{margin-bottom:20px;}
+    .form-group label{display:block;font-weight:600;margin-bottom:8px;font-size:0.9rem;}
+    .form-control{width:100%;padding:12px 16px;border:2px solid var(--border);border-radius:var(--radius-sm);background:var(--bg);color:var(--text);font-family:var(--font);font-size:0.95rem;outline:none;transition:border-color var(--transition);box-sizing:border-box;}
+    .form-control:focus{border-color:var(--primary-light);}
+    textarea.form-control{min-height:140px;resize:vertical;}
+    .form-success{display:none;text-align:center;padding:24px;background:rgba(22,163,74,0.1);border:1px solid var(--accent-green);border-radius:var(--radius-sm);color:var(--accent-green);}
+    .faq-section{margin-top:60px;}
+  </style>
+</head>
+<body>
+  <div id="loader"><div class="loader-spinner"></div></div>
+  <nav class="navbar"><div class="nav-content">
+    <a href="../index.html" class="nav-logo"><span>🏛️</span> Indian Polity</a>
+    <div class="nav-links" id="nav-links"><a href="../index.html">Home</a><a href="about-constitution.html">Constitution</a><a href="fundamental-rights.html">Rights</a><a href="parliament.html">Parliament</a><a href="judiciary.html">Judiciary</a><a href="quiz.html">Quiz</a><a href="notes.html">Notes</a><a href="contact.html" class="active">Contact</a></div>
+    <div class="nav-actions"><button class="search-btn">🔍</button><button class="theme-toggle">🌙</button><button class="hamburger"><span></span><span></span><span></span></button></div>
+  </div></nav>
+  <div class="search-modal"><div class="search-box"><input type="text" placeholder="Search topics... (Ctrl+K)"><div class="search-results"></div></div></div>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="../index.html">Home</a> <span>›</span> <span>Contact</span></div>
+      <h1>📬 Contact Us</h1>
+      <p>Have a question, suggestion, or found an error? We'd love to hear from you!</p>
+    </div>
+  </header>
+
+  <section class="content-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info-card" data-aos="fade-right">
+          <h2 style="margin-bottom:4px;">Get In Touch</h2>
+          <p style="color:var(--text-secondary);margin-bottom:24px;font-size:0.9rem;">We aim to respond within 24–48 hours.</p>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div><strong>Email</strong><br><span style="color:var(--text-secondary);font-size:0.9rem;">contact@indianpolity.edu</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🐦</div>
+            <div><strong>Twitter / X</strong><br><span style="color:var(--text-secondary);font-size:0.9rem;">@IndianPolityHub</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div><strong>Telegram</strong><br><span style="color:var(--text-secondary);font-size:0.9rem;">t.me/IndianPolityPortal</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">⏰</div>
+            <div><strong>Response Time</strong><br><span style="color:var(--text-secondary);font-size:0.9rem;">24–48 hours on working days</span></div>
+          </div>
+
+          <div style="margin-top:28px;padding:20px;background:var(--bg);border-radius:var(--radius-sm);border:1px solid var(--border);">
+            <h4 style="margin-bottom:8px;">🎯 Quick Links</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <a href="quiz.html" style="color:var(--primary-light);text-decoration:none;font-size:0.9rem;">→ Take the Polity Quiz</a>
+              <a href="pyq.html" style="color:var(--primary-light);text-decoration:none;font-size:0.9rem;">→ Practice UPSC PYQs</a>
+              <a href="notes.html" style="color:var(--primary-light);text-decoration:none;font-size:0.9rem;">→ Download Chapter Notes</a>
+              <a href="important-articles.html" style="color:var(--primary-light);text-decoration:none;font-size:0.9rem;">→ Important Articles List</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form" data-aos="fade-left">
+          <h2 style="margin-bottom:24px;">Send a Message</h2>
+          <div class="form-success" id="form-success">
+            <div style="font-size:2.5rem;margin-bottom:12px;">✅</div>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out. We'll get back to you soon.</p>
+          </div>
+          <form id="contact-form" novalidate>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" class="form-control" placeholder="Ravi Kumar" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" class="form-control" placeholder="ravi@email.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" class="form-control" required>
+                <option value="">-- Select a topic --</option>
+                <option>Content Error / Correction</option>
+                <option>Content Suggestion</option>
+                <option>Quiz Feedback</option>
+                <option>Technical Issue</option>
+                <option>General Inquiry</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" class="form-control" placeholder="Describe your query or suggestion in detail..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;" id="submit-btn">📨 Send Message</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- FAQ -->
+      <div class="faq-section" data-aos="fade-up">
+        <h2>❓ Frequently Asked Questions</h2>
+        <div class="accordion" style="margin-top:24px;">
+          <div class="accordion-item"><div class="accordion-header">Is this website free to use? <span class="icon">▼</span></div><div class="accordion-body"><div class="accordion-body-inner"><p>Yes! This platform is completely free for all UPSC aspirants. All content — articles, notes, quizzes, and PYQs — are openly accessible without any registration required.</p></div></div></div>
+          <div class="accordion-item"><div class="accordion-header">Can I download the notes as a PDF? <span class="icon">▼</span></div><div class="accordion-body"><div class="accordion-body-inner"><p>You can use your browser's <strong>Ctrl+P</strong> (or Cmd+P on Mac) to open the print dialog and save any page as a PDF. All pages are print-optimized with clean formatting.</p></div></div></div>
+          <div class="accordion-item"><div class="accordion-header">How often is the content updated? <span class="icon">▼</span></div><div class="accordion-body"><div class="accordion-body-inner"><p>We aim to update the content regularly, especially after major UPSC exams and constitutional developments. Topics like PYQs, amendments, and current constitutional changes are updated on priority.</p></div></div></div>
+          <div class="accordion-item"><div class="accordion-header">I found an error — how do I report it? <span class="icon">▼</span></div><div class="accordion-body"><div class="accordion-body-inner"><p>We appreciate your diligence! Please use the contact form above and select "Content Error / Correction" as the subject. Describe the topic, the error, and the correct information. We'll verify and update ASAP.</p></div></div></div>
+          <div class="accordion-item"><div class="accordion-header">Is this content enough for UPSC Prelims? <span class="icon">▼</span></div><div class="accordion-body"><div class="accordion-body-inner"><p>This platform covers the core syllabus for UPSC GS Paper II (Polity). For comprehensive preparation, supplement this with M. Laxmikanth's "Indian Polity" (must-read textbook), PYQ practice, and current affairs on constitutional developments.</p></div></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom"><p>© 2026 Indian Polity Learning Platform. Made for UPSC aspirants 🇮🇳</p></div></div></footer>
+  <button class="back-to-top">↑</button>
+  <script src="../js/main.js"></script>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      btn.textContent = '⏳ Sending...';
+      btn.disabled = true;
+      setTimeout(() => {
+        document.getElementById('contact-form').style.display = 'none';
+        document.getElementById('form-success').style.display = 'block';
+      }, 1200);
+    });
+  </script>
+</body>
+</html>
